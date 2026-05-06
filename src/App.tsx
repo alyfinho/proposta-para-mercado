@@ -15,7 +15,7 @@ import {
   CheckCircle2
 } from 'lucide-react';
 
-const FadeIn = ({ children, delay = 0 }: { children: ReactNode; delay?: number; key?: React.Key }) => (
+const FadeIn = ({ children, delay = 0 }: { children: ReactNode; delay?: number }) => (
   <motion.div
     initial={{ opacity: 0, y: 20 }}
     whileInView={{ opacity: 1, y: 0 }}
